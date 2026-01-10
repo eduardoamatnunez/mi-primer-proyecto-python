@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+.venv/
+
+# IA/Data Science
+data/
+models/*.pkl
+models/*.h5
+.ipynb_checkpoints/
+
+# Configuración
+.env
